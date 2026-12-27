@@ -1,0 +1,17 @@
+{
+  "appId": "{{BUNDLE_ID}}",
+  "appName": "{{APP_NAME}}",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "overrideUserAgent": "RicoMobileApp/1.0 ({{BUNDLE_ID}}; v{{APP_VERSION}})",
+  "appendUserAgent": "RicoMobileApp/1.0",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "{{BACKGROUND_COLOR}}"
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    }
+  }
+}
